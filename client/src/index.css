@@ -1,0 +1,160 @@
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --primary: #012d1d;
+  --primary-foreground: #ffffff;
+  --primary-fixed: #c1ecd4;
+  --primary-container: #1b4332;
+  --on-primary-fixed: #002114;
+  --secondary: #2c694e;
+  --secondary-foreground: #ffffff;
+  --secondary-container: #aeeecb;
+  --secondary-fixed: #b1f0ce;
+  --on-secondary-fixed: #002114;
+  --tertiary: #212a00;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #354100;
+  --tertiary-fixed: #cdf139;
+  --background: #f8f9fa;
+  --foreground: #191c1d;
+  --card: #ffffff;
+  --card-foreground: #191c1d;
+  --popover: #ffffff;
+  --popover-foreground: #191c1d;
+  --muted: #f3f4f5;
+  --muted-foreground: #414844;
+  --accent: #012d1d;
+  --accent-foreground: #ffffff;
+  --destructive: #ba1a1a;
+  --destructive-foreground: #ffffff;
+  --border: #e1e3e4;
+  --input: #e1e3e4;
+  --ring: #012d1d;
+  --radius: 0.25rem;
+  --on-surface: #191c1d;
+  --on-surface-variant: #414844;
+  --outline: #717973;
+  --outline-variant: #c1c8c2;
+  --surface-container: #edeeef;
+  --surface-container-low: #f3f4f5;
+  --surface-container-lowest: #ffffff;
+  --sidebar: #f8f9fa;
+  --sidebar-foreground: #191c1d;
+  --sidebar-primary: #012d1d;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #2c694e;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #e1e3e4;
+  --sidebar-ring: #012d1d;
+  --chart-1: #012d1d;
+  --chart-2: #2c694e;
+  --chart-3: #212a00;
+  --chart-4: #ba1a1a;
+  --chart-5: #c1ecd4;
+}
+
+.dark {
+  --primary: #a5d0b9;
+  --primary-foreground: #002114;
+  --secondary: #95d4b3;
+  --secondary-foreground: #002114;
+  --background: #0f1411;
+  --foreground: #e0e3e0;
+  --card: #1a1f1d;
+  --card-foreground: #e0e3e0;
+  --muted: #2e3132;
+  --muted-foreground: #c1c8c2;
+  --accent: #a5d0b9;
+  --accent-foreground: #002114;
+  --border: #2e3132;
+  --input: #2e3132;
+  --ring: #a5d0b9;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 700;
+  }
+  h1 {
+    @apply text-4xl md:text-5xl;
+  }
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+  h3 {
+    @apply text-2xl;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [type="button"]:not(:disabled),
+  [type="submit"]:not(:disabled),
+  [type="reset"]:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
+}
+
+.container {
+  @apply mx-auto max-w-7xl px-4 md:px-12;
+}
+
+.flex {
+  min-width: 0;
+  min-height: 0;
+}

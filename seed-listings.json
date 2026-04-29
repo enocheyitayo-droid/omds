@@ -1,0 +1,228 @@
+[
+  {
+    "address": "245 King Street West",
+    "city": "Toronto",
+    "province": "Ontario",
+    "postalCode": "M5H 3A9",
+    "price": 1450,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 750,
+    "description": "Bright and spacious 2-bedroom apartment in downtown Toronto with modern amenities, close to transit and shopping. Recently renovated kitchen and hardwood floors.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "1205 Dundas Street East",
+    "city": "Toronto",
+    "province": "Ontario",
+    "postalCode": "M4M 1R3",
+    "price": 1350,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "squareFeet": 550,
+    "description": "Cozy 1-bedroom apartment in Cabbagetown with exposed brick walls, large windows, and in-unit laundry. Pet-friendly building with rooftop access.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "3421 Bloor Street West",
+    "city": "Toronto",
+    "province": "Ontario",
+    "postalCode": "M6A 2B9",
+    "price": 1600,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "squareFeet": 850,
+    "description": "Modern 2-bedroom, 2-bathroom apartment in Kiensington with open-concept living, stainless steel appliances, and balcony overlooking the street.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "789 Bathurst Street",
+    "city": "Toronto",
+    "province": "Ontario",
+    "postalCode": "M5R 3G9",
+    "price": 1550,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 700,
+    "description": "Charming 2-bedroom apartment in artistic Bathurst corridor with high ceilings, large windows, and proximity to cafes and galleries.",
+    "availability": "taken",
+    "images": [
+      "https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "2156 Commercial Drive",
+    "city": "Vancouver",
+    "province": "British Columbia",
+    "postalCode": "V5N 4A4",
+    "price": 1700,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 800,
+    "description": "Vibrant 2-bedroom apartment on Commercial Drive with exposed brick, hardwood floors, and easy access to shops, restaurants, and transit.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "4521 Main Street",
+    "city": "Vancouver",
+    "province": "British Columbia",
+    "postalCode": "V5V 3X1",
+    "price": 1500,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "squareFeet": 600,
+    "description": "Cozy 1-bedroom in Mount Pleasant with updated kitchen, in-unit laundry, and balcony. Close to parks, cafes, and public transportation.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "1847 East Hastings Street",
+    "city": "Vancouver",
+    "province": "British Columbia",
+    "postalCode": "V5L 1S5",
+    "price": 1350,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "squareFeet": 500,
+    "description": "Affordable 1-bedroom apartment in Strathcona with character, vintage details, and community-oriented neighborhood. Close to transit.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "3245 Rue Saint-Denis",
+    "city": "Montreal",
+    "province": "Quebec",
+    "postalCode": "H2X 3L2",
+    "price": 1200,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 700,
+    "description": "Spacious 2-bedroom apartment in the Plateau with original hardwood floors, high ceilings, and proximity to vibrant nightlife and dining.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "567 Rue de la Montagne",
+    "city": "Montreal",
+    "province": "Quebec",
+    "postalCode": "H3C 2B2",
+    "price": 1400,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "squareFeet": 800,
+    "description": "Modern 2-bedroom, 2-bathroom apartment in downtown Montreal with floor-to-ceiling windows, gym access, and concierge service.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "2134 Boulevard Saint-Laurent",
+    "city": "Montreal",
+    "province": "Quebec",
+    "postalCode": "H2X 2T3",
+    "price": 1100,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "squareFeet": 550,
+    "description": "Charming 1-bedroom loft in the Main with exposed brick, skylights, and artistic neighborhood vibe. Close to shops and restaurants.",
+    "availability": "taken",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "1456 Whyte Avenue",
+    "city": "Edmonton",
+    "province": "Alberta",
+    "postalCode": "T6J 1E5",
+    "price": 1050,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 700,
+    "description": "Affordable 2-bedroom apartment on Whyte Avenue with character, near trendy shops, cafes, and entertainment. Pet-friendly building.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "3892 17th Avenue SW",
+    "city": "Calgary",
+    "province": "Alberta",
+    "postalCode": "T3E 0B4",
+    "price": 1150,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 750,
+    "description": "Spacious 2-bedroom apartment in Mission with modern finishes, in-unit laundry, and views of downtown. Close to parks and shopping.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "2567 Portage Avenue",
+    "city": "Winnipeg",
+    "province": "Manitoba",
+    "postalCode": "R3J 0H5",
+    "price": 900,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 700,
+    "description": "Great value 2-bedroom apartment in Winnipeg with updated kitchen, hardwood floors, and excellent transit access. Affordable living.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "1234 Gottingen Street",
+    "city": "Halifax",
+    "province": "Nova Scotia",
+    "postalCode": "B3K 3B7",
+    "price": 1000,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 650,
+    "description": "Charming 2-bedroom apartment in North End Halifax with hardwood floors, large windows, and walkable neighborhood with local businesses.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop"
+    ]
+  },
+  {
+    "address": "4521 Rue Laurier",
+    "city": "Quebec City",
+    "province": "Quebec",
+    "postalCode": "G1R 2H3",
+    "price": 950,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "squareFeet": 500,
+    "description": "Cozy 1-bedroom apartment in Saint-Jean-Baptiste with original charm, near cafes, galleries, and the vibrant cultural scene.",
+    "availability": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop"
+    ]
+  }
+]
